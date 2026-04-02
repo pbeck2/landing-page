@@ -1,0 +1,24 @@
+.price-tile {
+  flex: 1;
+  border: 1px solid #e0d8ce;
+  border-radius: 5px;
+  padding: 24px 28px;
+  background: #faf7f2;
+}
+
+.price-tile h3 {
+  margin-bottom: 2px;
+}
+
+.price-tag {
+  font-size: 28px;
+  font-weight: 700;
+  color: #c9943e;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.price-tile p {
+  font-size: 14px;
+  margin: 0;
+}

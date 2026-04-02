@@ -1,0 +1,72 @@
+.form-toggle-input {
+  display: none;
+}
+
+.order-btn {
+  cursor: pointer;
+  font-size: 16px;
+  padding: 14px 40px;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.form-panel {
+  display: none;
+  margin-top: 32px;
+}
+
+.form-toggle-input:checked ~ .order-btn {
+  display: none;
+}
+
+.form-toggle-input:checked ~ .form-panel {
+  display: block;
+}
+
+.product-select {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #fff;
+  border: 1px solid #ddd6cc;
+  border-radius: 4px;
+  color: #4a4440;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.product-select:focus {
+  outline: none;
+  border-color: #c9943e;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #fff;
+  border: 1px solid #ddd6cc;
+  border-radius: 4px;
+  color: #4a4440;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #c9943e;
+}
+
+.contact-form textarea {
+  height: 80px;
+  resize: none;
+}
